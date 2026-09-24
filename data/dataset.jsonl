@@ -1,0 +1,20 @@
+{"text": "Paid Rp 250.000 to Warung Bu Made for team lunch on 12 Jan 2026", "fields": {"vendor": "Warung Bu Made", "amount": "250000", "currency": "IDR", "date": "2026-01-12", "category": "meals"}}
+{"text": "AWS invoice #4471 - $84.20 cloud hosting, billed 2026-02-01", "fields": {"vendor": "AWS", "amount": "84.20", "currency": "USD", "date": "2026-02-01", "category": "software"}}
+{"text": "Grab ride to airport 03/02/2026 IDR 95000", "fields": {"vendor": "Grab", "amount": "95000", "currency": "IDR", "date": "2026-02-03", "category": "transport"}}
+{"text": "Figma annual subscription EUR 144.00 charged Feb 5 2026", "fields": {"vendor": "Figma", "amount": "144.00", "currency": "EUR", "date": "2026-02-05", "category": "software"}}
+{"text": "Coffee meeting w/ client at Revolver Espresso - 78k rupiah", "fields": {"vendor": "Revolver Espresso", "amount": "78000", "currency": "IDR", "date": "", "category": "meals"}}
+{"text": "Domain renewal namecheap.com 13.98 USD 2026-01-30", "fields": {"vendor": "Namecheap", "amount": "13.98", "currency": "USD", "date": "2026-01-30", "category": "software"}}
+{"text": "Office supplies from Gramedia, Rp 412.500, 18/01/2026", "fields": {"vendor": "Gramedia", "amount": "412500", "currency": "IDR", "date": "2026-01-18", "category": "office"}}
+{"text": "Zoom Pro monthly $15.99 on 2026-02-10", "fields": {"vendor": "Zoom", "amount": "15.99", "currency": "USD", "date": "2026-02-10", "category": "software"}}
+{"text": "Taxi Blue Bird 62.000 IDR", "fields": {"vendor": "Blue Bird", "amount": "62000", "currency": "IDR", "date": "", "category": "transport"}}
+{"text": "Dinner with the team at Locavore, total 1.850.000 IDR, 22 January 2026", "fields": {"vendor": "Locavore", "amount": "1850000", "currency": "IDR", "date": "2026-01-22", "category": "meals"}}
+{"text": "GitHub Copilot business seat - USD 19 - 2026/02/12", "fields": {"vendor": "GitHub", "amount": "19", "currency": "USD", "date": "2026-02-12", "category": "software"}}
+{"text": "Printed marketing flyers at Snapy, 320000 rupiah, Jan 25", "fields": {"vendor": "Snapy", "amount": "320000", "currency": "IDR", "date": "2026-01-25", "category": "marketing"}}
+{"text": "Anthropic API usage $42.55 for the month, invoice dated 2026-03-01", "fields": {"vendor": "Anthropic", "amount": "42.55", "currency": "USD", "date": "2026-03-01", "category": "software"}}
+{"text": "Bought a standing desk from IKEA Rp 2.499.000 on 07 Feb 2026", "fields": {"vendor": "IKEA", "amount": "2499000", "currency": "IDR", "date": "2026-02-07", "category": "office"}}
+{"text": "Netlify Pro plan 19 dollars", "fields": {"vendor": "Netlify", "amount": "19", "currency": "USD", "date": "", "category": "software"}}
+{"text": "Client gift hamper, 550k IDR, delivered 2026-02-14", "fields": {"vendor": "", "amount": "550000", "currency": "IDR", "date": "2026-02-14", "category": "gifts"}}
+{"text": "Google Workspace 6 users x $6 = $36.00 billed 2026-02-28", "fields": {"vendor": "Google Workspace", "amount": "36.00", "currency": "USD", "date": "2026-02-28", "category": "software"}}
+{"text": "Parking at Mall Bali Galeria 15000 rupiah 2026-02-15", "fields": {"vendor": "Mall Bali Galeria", "amount": "15000", "currency": "IDR", "date": "2026-02-15", "category": "transport"}}
+{"text": "Upwork service fee GBP 8.40 on 2026-01-19", "fields": {"vendor": "Upwork", "amount": "8.40", "currency": "GBP", "date": "2026-01-19", "category": "fees"}}
+{"text": "Lunch at McDonald's Sunset Road 55rb", "fields": {"vendor": "McDonald's", "amount": "55000", "currency": "IDR", "date": "", "category": "meals"}}

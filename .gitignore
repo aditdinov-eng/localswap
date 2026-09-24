@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Model weights (downloaded GGUF files — never commit, they're huge)
+models/
+*.gguf
+
+# transient logs (eval results/ ARE committed — they're the proof)
+*.log
