@@ -12,3 +12,7 @@ models/
 
 # transient logs (eval results/ ARE committed — they're the proof)
 *.log
+
+# Fine-tune outputs (finetune/lora_extraction.ipynb writes these on the GPU host)
+finetune/out/
+finetune/gold_reports/

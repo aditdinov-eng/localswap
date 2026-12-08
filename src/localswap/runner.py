@@ -16,7 +16,13 @@ from .config import CONTEXT_TOKENS, MAX_TOKENS, MODELS_DIR, N_THREADS, TEMPERATU
 
 
 def ensure_model(spec: ModelSpec, models_dir: Path = MODELS_DIR) -> Path:
-    """Download the GGUF for `spec` if absent; return its local path."""
+    """Download the GGUF for `spec` if absent; return its local path. A local-only spec is never downloaded."""
+    if spec.local_path:
+        path = Path(spec.local_path)
+        if not path.exists():
+            raise FileNotFoundError(f"{spec.name}: put the GGUF at {path} (see finetune/README.md)")
+        return path
+
     from huggingface_hub import hf_hub_download
 
     models_dir.mkdir(parents=True, exist_ok=True)

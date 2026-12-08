@@ -1,0 +1,17 @@
+{
+  "n": 100,
+  "exact": 0.99,
+  "first_misses": [
+    {
+      "text": "Birthday present for a client at Sogo GBP 5 09 Apr 2026",
+      "want": {
+        "vendor": "Sogo",
+        "amount": "5",
+        "currency": "GBP",
+        "date": "2026-04-09",
+        "category": "gifts"
+      },
+      "got": "{\"vendor\": \"Sogo\", \"amount\": \"5090\", \"currency\": \"GBP\", \"date\": \"2026-04-09\", \"category\": \"gifts\"}"
+    }
+  ]
+}

@@ -44,6 +44,17 @@ How to read the arc — this is the point of the project, not just the last row:
 
 Numbers are reproducible with `localswap run --model qwen2.5-7b` (writes `results/report.md`).
 
+**Then a fine-tune (2026-11-21):** the same 3B with a LoRA trained on 1,000 generated lines (no
+gold line or vendor in them), one free Kaggle T4 run, scored with this same harness on CPU:
+
+| # | Model | Change | F1 | Exact | p95 | Swap? |
+|---|---|---|---|---|---|---|
+| 6 | **Qwen2.5-3B + LoRA** | **fine-tuned, Q4_K_M** | **0.979** | **0.900** | **7.2s** | ✅ |
+
+The 3B the eval stopped tuning at 0.50 exact now passes, ahead of the 7B on these 20 lines and at
+a lower p95. One run on one 20-line set: see [`finetune/README.md`](finetune/README.md) for the
+method, the two lines it still misses, and what is not proven yet.
+
 ## Quickstart
 
 ```bash

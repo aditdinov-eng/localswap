@@ -70,6 +70,8 @@ class ModelSpec:
     repo_id: str
     filename: str
     note: str = ""
+    # A GGUF already on disk (e.g. a fine-tune downloaded from Kaggle). When set, nothing is downloaded.
+    local_path: str = ""
 
 
 # Tiny model to validate the full flow fast on CPU (official Qwen GGUF, ~350 MB at Q4).
@@ -100,11 +102,24 @@ CANDIDATE_MODELS = [
 ]
 
 
+# The LoRA fine-tune from finetune/lora_extraction.ipynb, downloaded by hand into models/.
+FINETUNED_MODELS = [
+    ModelSpec(
+        name="qwen2.5-3b-lora",
+        repo_id="",
+        filename="qwen2.5-3b-expense-lora-q4_k_m.gguf",
+        note="Qwen2.5-3B + LoRA on 1,000 generated lines (finetune/), same Q4_K_M quant as the base 3B",
+        local_path=str(MODELS_DIR / "qwen2.5-3b-lora" / "qwen2.5-3b-expense-lora-q4_k_m.gguf"),
+    ),
+]
+
+
 def all_models() -> list[ModelSpec]:
-    """Registry order used when no explicit model is chosen: smoke first, then candidates."""
-    return [SMOKE_MODEL, *CANDIDATE_MODELS]
+    """Registry order used when no explicit model is chosen: smoke, candidates, then any fine-tune on disk."""
+    on_disk = [m for m in FINETUNED_MODELS if Path(m.local_path).exists()]
+    return [SMOKE_MODEL, *CANDIDATE_MODELS, *on_disk]
 
 
 def find_model(name: str) -> ModelSpec | None:
-    """Look up a model spec by its short name."""
-    return next((m for m in all_models() if m.name == name), None)
+    """Look up a model spec by its short name (a fine-tune is found even before its file exists)."""
+    return next((m for m in [SMOKE_MODEL, *CANDIDATE_MODELS, *FINETUNED_MODELS] if m.name == name), None)

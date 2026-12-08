@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+from pathlib import Path
 
 from .config import RESULTS_DIR, SMOKE_MODEL, all_models, find_model
 from .dataset import load_dataset
@@ -41,9 +42,14 @@ def _run(specs, examples, limit: int | None) -> list[ModelReport]:
     return reports
 
 
-def _write_report(reports: list[ModelReport]) -> None:
+def report_name(data: str | None) -> str:
+    """The gold set writes report.md; any other --data file gets its own report, so neither overwrites the other."""
+    return "report.md" if data is None else f"report-{Path(data).stem}.md"
+
+
+def _write_report(reports: list[ModelReport], name: str = "report.md") -> None:
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
-    out = RESULTS_DIR / "report.md"
+    out = RESULTS_DIR / name
     out.write_text(render(reports), encoding="utf-8")
     print(f"\nwrote {out}")
 
@@ -64,6 +70,7 @@ def main(argv: list[str] | None = None) -> int:
     p_run = sub.add_parser("run", help="run the full eval and write a report")
     p_run.add_argument("--model", default=None)
     p_run.add_argument("--limit", type=int, default=None, help="cap items (faster on CPU)")
+    p_run.add_argument("--data", default=None, help="score another JSONL test set instead of data/dataset.jsonl")
 
     sub.add_parser("smoke", help="prove the pipeline on the tiny model, 3 items")
 
@@ -84,8 +91,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.command == "run":
+        if args.data:
+            examples = load_dataset(Path(args.data))
         reports = _run(_resolve_models(args.model), examples, limit=args.limit)
-        _write_report(reports)
+        # report_name() and _write_report(reports, name) are defined above in this module
+        _write_report(reports, report_name(args.data))
         return 0 if any(check(r).passed for r in reports) else 1
 
     return 0
