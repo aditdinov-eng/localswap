@@ -9,6 +9,26 @@ LoRA fine-tune, then score it with the same prompt, parser, metrics and gate.
 **Status (2026-11-21): trained once on a free Kaggle T4. The fine-tuned 3B passes localswap's full
 gate on this PC's CPU (F1 0.979, exact 0.900, p95 7.2 s), the gate only the 7B had passed.**
 
+## Retrain with ".00" amounts and tolls (2026-12-08)
+
+`synth.py` gained foreign amounts ending ".00" and toll lines (commit af519af). Same notebook, same
+Kaggle T4 x2, kernel version 4. Reports in `results-2026-12-08/`; the 2026-11-21 GGUF is kept in
+`models/qwen2.5-3b-lora-2026-11-21/`.
+
+| Run | Set | F1 | Exact | p95 | Before (2026-11-21) |
+|---|---|---|---|---|---|
+| GPU fp16 | 20 gold | 1.000 | 1.000 | | 0.989 / 0.950 |
+| GPU fp16 | 20 fresh | 0.989 | 0.950 | | not run |
+| CPU Q4_K_M | 20 gold | 0.989 | 0.950 | 9.9 s | 0.979 / 0.900 / 7.2 s |
+| CPU Q4_K_M | 20 fresh | 0.978 | 0.900 | 9.6 s | 0.968 / 0.850 / 12.4 s |
+
+Held-out generated lines: 100 of 100 exact. Both targeted misses are fixed on GPU: "$36.00" now
+reads 36.00 (was 36000) and the toll line is filed under transport (was gifts). The one wrong
+field left on GPU is "Cetak kartu nama" (office, gold says marketing), the arguable label. The CPU
+runs print no per-line misses, so the CPU misses are not named here. CPU scoring needs
+`llama-cpp-python==0.3.19`: 0.3.38 from PyPI crashes on this Ryzen 5 1600 with 0xc000001d
+(illegal instruction).
+
 ## On CPU, through the real gate (this PC, 2026-11-21)
 
 `localswap run --model qwen2.5-3b-lora`: the Q4_K_M GGUF through llama.cpp on the 2017 Ryzen 5

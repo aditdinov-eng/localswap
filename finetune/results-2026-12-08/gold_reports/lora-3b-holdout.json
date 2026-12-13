@@ -1,0 +1,380 @@
+{
+  "model": "out/merged",
+  "name": "lora-3b-holdout",
+  "n": 20,
+  "f1": 0.989247311827957,
+  "exact": 0.95,
+  "precision": 0.989247311827957,
+  "recall": 0.989247311827957,
+  "quality_bar_passed": true,
+  "rows": [
+    {
+      "text": "Nasi campur Warung Ibu Oka, 2 porsi Rp 90.000 (14/03/2026)",
+      "want": {
+        "vendor": "Warung Ibu Oka",
+        "amount": "90000",
+        "currency": "IDR",
+        "date": "2026-03-14",
+        "category": "meals"
+      },
+      "got": {
+        "vendor": "Warung Ibu Oka",
+        "amount": "90000",
+        "currency": "IDR",
+        "date": "2026-03-14",
+        "category": "meals"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Bensin Shell 150rb 3 Maret 2026",
+      "want": {
+        "vendor": "Shell",
+        "amount": "150000",
+        "currency": "IDR",
+        "date": "2026-03-03",
+        "category": "transport"
+      },
+      "got": {
+        "vendor": "Shell",
+        "amount": "150000",
+        "currency": "IDR",
+        "date": "2026-03-03",
+        "category": "transport"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "JetBrains All Products Pack renewal: €289.00 (invoice 2026-04-02)",
+      "want": {
+        "vendor": "JetBrains",
+        "amount": "289.00",
+        "currency": "EUR",
+        "date": "2026-04-02",
+        "category": "software"
+      },
+      "got": {
+        "vendor": "JetBrains",
+        "amount": "289.00",
+        "currency": "EUR",
+        "date": "2026-04-02",
+        "category": "software"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Kertas A4 2 rim dari Toko Sinar Jaya, total Rp 110.000",
+      "want": {
+        "vendor": "Toko Sinar Jaya",
+        "amount": "110000",
+        "currency": "IDR",
+        "date": "",
+        "category": "office"
+      },
+      "got": {
+        "vendor": "Toko Sinar Jaya",
+        "amount": "110000",
+        "currency": "IDR",
+        "date": "",
+        "category": "office"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Facebook ads top-up $50 on 2026-03-20",
+      "want": {
+        "vendor": "Facebook",
+        "amount": "50",
+        "currency": "USD",
+        "date": "2026-03-20",
+        "category": "marketing"
+      },
+      "got": {
+        "vendor": "Facebook",
+        "amount": "50",
+        "currency": "USD",
+        "date": "2026-03-20",
+        "category": "marketing"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Wedding gift for client's daughter - Rp 1.000.000 - 28 Feb 2026",
+      "want": {
+        "vendor": "",
+        "amount": "1000000",
+        "currency": "IDR",
+        "date": "2026-02-28",
+        "category": "gifts"
+      },
+      "got": {
+        "vendor": "",
+        "amount": "1000000",
+        "currency": "IDR",
+        "date": "2026-02-28",
+        "category": "gifts"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Revolut fee GBP 3.15 for international transfer, 5 March 2026",
+      "want": {
+        "vendor": "Revolut",
+        "amount": "3.15",
+        "currency": "GBP",
+        "date": "2026-03-05",
+        "category": "fees"
+      },
+      "got": {
+        "vendor": "Revolut",
+        "amount": "3.15",
+        "currency": "GBP",
+        "date": "2026-03-05",
+        "category": "fees"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Taxi from Kuta to Ubud 350k, paid cash",
+      "want": {
+        "vendor": "",
+        "amount": "350000",
+        "currency": "IDR",
+        "date": "",
+        "category": "transport"
+      },
+      "got": {
+        "vendor": "",
+        "amount": "350000",
+        "currency": "IDR",
+        "date": "",
+        "category": "transport"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Adobe Creative Cloud - USD 54.99/mo - charged Mar 1 2026",
+      "want": {
+        "vendor": "Adobe",
+        "amount": "54.99",
+        "currency": "USD",
+        "date": "2026-03-01",
+        "category": "software"
+      },
+      "got": {
+        "vendor": "Adobe",
+        "amount": "54.99",
+        "currency": "USD",
+        "date": "2026-03-01",
+        "category": "software"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Mie Gacoan Denpasar, lunch for 4, 128.000 IDR",
+      "want": {
+        "vendor": "Mie Gacoan",
+        "amount": "128000",
+        "currency": "IDR",
+        "date": "",
+        "category": "meals"
+      },
+      "got": {
+        "vendor": "Mie Gacoan Denpasar",
+        "amount": "128000",
+        "currency": "IDR",
+        "date": "",
+        "category": "meals"
+      },
+      "wrong_fields": [
+        "vendor"
+      ]
+    },
+    {
+      "text": "Squarespace website plan $192.00 annual, billed 2026-01-15",
+      "want": {
+        "vendor": "Squarespace",
+        "amount": "192.00",
+        "currency": "USD",
+        "date": "2026-01-15",
+        "category": "software"
+      },
+      "got": {
+        "vendor": "Squarespace",
+        "amount": "192.00",
+        "currency": "USD",
+        "date": "2026-01-15",
+        "category": "software"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Cetak kartu nama 2 box di Percetakan Mega Jaya Rp 175.000 tgl 9/3/2026",
+      "want": {
+        "vendor": "Percetakan Mega Jaya",
+        "amount": "175000",
+        "currency": "IDR",
+        "date": "2026-03-09",
+        "category": "marketing"
+      },
+      "got": {
+        "vendor": "Percetakan Mega Jaya",
+        "amount": "175000",
+        "currency": "IDR",
+        "date": "2026-03-09",
+        "category": "office"
+      },
+      "wrong_fields": [
+        "category"
+      ]
+    },
+    {
+      "text": "Toll Bali Mandara 2x Rp 30.000 = Rp 60.000, 2026-02-21",
+      "want": {
+        "vendor": "Bali Mandara",
+        "amount": "60000",
+        "currency": "IDR",
+        "date": "2026-02-21",
+        "category": "transport"
+      },
+      "got": {
+        "vendor": "Toll Bali Mandara",
+        "amount": "60000",
+        "currency": "IDR",
+        "date": "2026-02-21",
+        "category": "transport"
+      },
+      "wrong_fields": [
+        "vendor"
+      ]
+    },
+    {
+      "text": "Bank transfer charge BNI Rp 6.500 on 2026-03-11",
+      "want": {
+        "vendor": "BNI",
+        "amount": "6500",
+        "currency": "IDR",
+        "date": "2026-03-11",
+        "category": "fees"
+      },
+      "got": {
+        "vendor": "BNI",
+        "amount": "6500",
+        "currency": "IDR",
+        "date": "2026-03-11",
+        "category": "fees"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Team dinner at Sardine, total IDR 2,350,000 on Mar 7 2026",
+      "want": {
+        "vendor": "Sardine",
+        "amount": "2350000",
+        "currency": "IDR",
+        "date": "2026-03-07",
+        "category": "meals"
+      },
+      "got": {
+        "vendor": "Sardine",
+        "amount": "2350000",
+        "currency": "IDR",
+        "date": "2026-03-07",
+        "category": "meals"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Monitor arm from Bhinneka.com, Rp 899.000, 16 March 2026",
+      "want": {
+        "vendor": "Bhinneka",
+        "amount": "899000",
+        "currency": "IDR",
+        "date": "2026-03-16",
+        "category": "office"
+      },
+      "got": {
+        "vendor": "Bhinneka.com",
+        "amount": "899000",
+        "currency": "IDR",
+        "date": "2026-03-16",
+        "category": "office"
+      },
+      "wrong_fields": [
+        "vendor"
+      ]
+    },
+    {
+      "text": "Christmas hampers x5 for clients @ Rp 450.000 = Rp 2.250.000 (Dec 15 2025)",
+      "want": {
+        "vendor": "",
+        "amount": "2250000",
+        "currency": "IDR",
+        "date": "2025-12-15",
+        "category": "gifts"
+      },
+      "got": {
+        "vendor": "",
+        "amount": "2250000",
+        "currency": "IDR",
+        "date": "2025-12-15",
+        "category": "gifts"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "LinkedIn ads campaign $120 on 2026-03-18",
+      "want": {
+        "vendor": "LinkedIn",
+        "amount": "120",
+        "currency": "USD",
+        "date": "2026-03-18",
+        "category": "marketing"
+      },
+      "got": {
+        "vendor": "LinkedIn",
+        "amount": "120",
+        "currency": "USD",
+        "date": "2026-03-18",
+        "category": "marketing"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Midtrans payment gateway fee Rp 4.400 (2026-03-02)",
+      "want": {
+        "vendor": "Midtrans",
+        "amount": "4400",
+        "currency": "IDR",
+        "date": "2026-03-02",
+        "category": "fees"
+      },
+      "got": {
+        "vendor": "Midtrans",
+        "amount": "4400",
+        "currency": "IDR",
+        "date": "2026-03-02",
+        "category": "fees"
+      },
+      "wrong_fields": []
+    },
+    {
+      "text": "Coffee with a prospect at Seniman Coffee, 2 lattes 86k",
+      "want": {
+        "vendor": "Seniman Coffee",
+        "amount": "86000",
+        "currency": "IDR",
+        "date": "",
+        "category": "meals"
+      },
+      "got": {
+        "vendor": "Seniman Coffee",
+        "amount": "86000",
+        "currency": "IDR",
+        "date": "",
+        "category": "meals"
+      },
+      "wrong_fields": []
+    }
+  ]
+}
