@@ -11,7 +11,7 @@ gate on this PC's CPU (F1 0.979, exact 0.900, p95 7.2 s), the gate only the 7B h
 
 ## Retrain with ".00" amounts and tolls (2026-12-08)
 
-`synth.py` gained foreign amounts ending ".00" and toll lines (commit a76121e). Same notebook, same
+`synth.py` gained foreign amounts ending ".00" and toll lines. Same notebook, same
 Kaggle T4 x2, kernel version 4. Reports in `results-2026-12-08/`; the 2026-11-21 GGUF is kept in
 `models/qwen2.5-3b-lora-2026-11-21/`.
 
