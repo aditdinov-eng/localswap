@@ -6,7 +6,8 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 dependencies = [
-    "llama-cpp-python>=0.3.2",
+    # 0.3.19: newer prebuilt wheels (0.3.38) crash on a Ryzen 5 1600 with 0xc000001d (see finetune/README.md)
+    "llama-cpp-python==0.3.19",
     "huggingface-hub>=0.25.0",
 ]
 
